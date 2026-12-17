@@ -1,0 +1,17 @@
+{
+  "name": "freshcart-backend",
+  "version": "1.0.0",
+  "description": "FreshCart grocery store REST API",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "reset-db": "node src/db.js --reset"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
